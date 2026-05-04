@@ -32,7 +32,7 @@ build/
 ### VS Code ###
 .vscode/
 
-.en.example
+.env.example
 .env.local
 .CAMBIOS_REALIZADOS.md
 .PROYECTO_EXPLICADO.md
